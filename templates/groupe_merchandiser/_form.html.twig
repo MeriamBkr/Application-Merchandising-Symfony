@@ -1,0 +1,30 @@
+{% extends 'back/dash.html.twig' %}
+
+
+{% block title %}Brands{% endblock %}
+
+
+{% block body %}
+
+
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+
+{{ form_start(form) }}
+    <div class="form-group">
+    {{ form_label(form.nom,'Name') }}
+    {{ form_widget(form.nom,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.nom) }}
+    </div>
+    <button class="btn btn-primary me-2">{{ button_label|default('Save') }}</button>
+{{ form_end(form) }} 
+
+
+       </div>
+    </div>
+</div>
+
+{% endblock %}
+ 

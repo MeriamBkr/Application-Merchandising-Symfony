@@ -1,0 +1,85 @@
+{% extends 'back/dash.html.twig' %}
+
+
+{% block title %}Products{% endblock %}
+
+
+{% block body %}
+
+
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+
+{{ form_start(form) }}
+    
+<div class="form-group">
+    {{ form_label(form.nom,'Name') }}
+    {{ form_widget(form.nom,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.nom) }}
+</div>
+{# <div class="form-group">
+    {{ form_label(form.reference,'Reference') }}
+    {{ form_widget(form.reference,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.reference) }} 
+</div>
+<div class="form-group">
+    {{ form_label(form.dateCreation,'Date Of Creation') }}
+    {{ form_widget(form.dateCreation,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.dateCreation) }}
+</div> #}
+<div class="form-group">
+    {{ form_label(form.Societe,'Company') }}
+    {{ form_widget(form.Societe,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.Societe) }}
+</div>
+<div class="form-group">
+    {{ form_label(form.Marque,'Brand') }}
+    {{ form_widget(form.Marque,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.Marque) }}
+</div>
+<div class="form-group">
+    {{ form_label(form.SousCategorie,'Sub Category') }}
+    {{ form_widget(form.SousCategorie,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.SousCategorie) }}
+</div>
+<button class="btn btn-primary me-2">{{ button_label|default('Save') }}</button>
+{{ form_end(form) }}
+
+        </div>
+    </div>
+</div>
+
+{% endblock %}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

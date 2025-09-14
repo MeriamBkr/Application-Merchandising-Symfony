@@ -1,0 +1,70 @@
+{% extends 'back/dash.html.twig' %}
+
+
+{% block title %}Visits{% endblock %}
+
+
+{% block body %}
+
+
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+
+
+{{ form_start(form) }}
+
+
+    <div class="form-group">
+    {{ form_label(form.nom,'Name') }}
+    {{ form_widget(form.nom,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.nom) }}
+    </div>
+    <div class="form-group">
+    {{ form_label(form.Produit,'Product') }}
+    {{ form_widget(form.Produit,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.Produit) }}
+    </div> 
+    <div class="form-check2" >
+    {{ form_label(form.availability,'Availability') }}
+    {{ form_widget(form.availability,{'attr':{'class':'form-check2'}}) }}
+    {{ form_errors(form.availability) }}
+    </div> 
+    <div class="form-group">
+    {{ form_label(form.photo,'Photo') }}
+    {{ form_widget(form.photo,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.photo) }}
+    </div>
+    {# <div class="form-group">
+    {{ form_label(form.datePrisePhoto,'Date') }}
+    {{ form_widget(form.datePrisePhoto,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.datePrisePhoto) }}
+    </div> #}
+    <div class="form-group">
+    {{ form_label(form.prix,'Price') }}
+    {{ form_widget(form.prix,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.prix) }}
+    </div>
+    {# <div class="form-group">
+    {{ form_label(form.ordre,'Rank') }}
+    {{ form_widget(form.ordre,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.ordre) }}
+    </div> #}
+    <div class="form-group">
+    {{ form_label(form.Compagne,'Campaign') }}
+    {{ form_widget(form.Compagne,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.Compagne) }}
+    </div>
+    
+
+
+    <button class="btn btn-primary me-2">{{ button_label|default('Save') }}</button>
+
+{{ form_end(form) }} 
+
+</div>
+    </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,15 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}New Merchandiser group{% endblock %}
+
+{% block body %}
+    <div class="container" style="margin-top: 20px";>
+    <h4>Create new Merchandiser group</h4>
+    </div>
+
+    {{ include('groupe_merchandiser/_form.html.twig') }}
+    <div class="container">
+    <a href="{{ path('app_groupe_merchandiser_index') }}"><h6>Back to list</h6></a>
+    </div>
+
+{% endblock %} 

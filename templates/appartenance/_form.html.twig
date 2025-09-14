@@ -1,0 +1,43 @@
+{% extends 'back/dash.html.twig' %}
+
+
+{% block title %}Affiliation{% endblock %}
+
+
+{% block body %}
+
+
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+
+{{ form_start(form) }}
+<div class="form-group">
+    {{ form_label(form.dateDebut,'Start date') }}
+    {{ form_widget(form.dateDebut,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.dateDebut) }}
+</div>
+<div class="form-group">
+    {{ form_label(form.dateFin,'End date') }}
+    {{ form_widget(form.dateFin,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.dateFin) }}
+</div>
+<div class="form-group">
+    {{ form_label(form.User,'Merchandiser') }}
+    {{ form_widget(form.User,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.User) }}
+</div>
+<div class="form-group">
+    {{ form_label(form.GroupeMerchandiser,'Merchandisers group') }}
+    {{ form_widget(form.GroupeMerchandiser,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.GroupeMerchandiser) }}
+</div>
+    <button class="btn btn-primary me-2">{{ button_label|default('Save') }}</button>
+{{ form_end(form) }} 
+
+      </div>
+    </div>
+</div>
+
+{% endblock %}

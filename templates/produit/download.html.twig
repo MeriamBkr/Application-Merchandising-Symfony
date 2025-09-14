@@ -1,0 +1,28 @@
+{% extends "basePDF.html.twig" %}
+
+{% block title %}Report of the product {{produit.nom}} {% endblock %}
+{% block body %}
+    <img src="http://the-webside.com/wp-content/uploads/2020/03/logo-1-1.png" width="10%" alt="main_logo">
+    <h4>Report of the product "{{produit.nom}}"</h4>
+    <table border = 1>
+        <tr>
+                <th>Product's ID</th>  
+                <th>Product's Name</th>
+                <th>Product's Company</th>
+                <th>Product's Brand</th> 
+                <th>Product's Sub Category</th>   
+        </tr>
+        <tbody>
+            <tr>
+                <td>{{ produit.id }}</td>
+                <td>{{ produit.nom }}</td>b
+                <td>{{ produit.Societe }}</td>
+                <td>{{ produit.Marque }}</td>
+                <td>{{ produit.SousCategorie }}</td>
+            </tr>
+        </tbody>
+    </table>
+
+
+    
+{% endblock %}

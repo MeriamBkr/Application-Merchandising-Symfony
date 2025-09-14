@@ -1,0 +1,23 @@
+.pagination {
+    margin-bottom: 10px;
+}
+
+.pagination-wrapper .pagination > * {
+    display: inline-block;
+    margin-right: 5px;
+    padding: 5px 10px;
+    background-color: #eee;
+    color: #000;
+    border: 1px solid #ccc;
+}
+
+.pagination-wrapper .pagination .current {
+    background-color: #d155ac;
+    color: #fff;
+}
+
+.pagination-wrapper .pagination > *:hover {
+    background-color: #ccc;
+}
+  
+  

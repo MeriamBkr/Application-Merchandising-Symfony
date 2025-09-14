@@ -1,0 +1,15 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}New company{% endblock %}
+
+{% block body %}
+<div class="container">
+    <h4>Create new company</h4>
+</div>
+
+    {{ include('societe/_form.html.twig') }}
+
+<div class="container">
+    <a href="{{ path('app_societe_index') }}"><h6>Back to list</h6></a>
+</div>
+{% endblock %} 

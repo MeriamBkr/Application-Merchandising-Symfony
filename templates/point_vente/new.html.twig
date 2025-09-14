@@ -1,0 +1,15 @@
+{% extends 'base.html.twig' %}
+
+{% block  title %}New Point of sale{% endblock %}
+
+{% block body %}
+<div class="container" style="margin-top: 20px";>
+    <h4>Create new Point of sale</h4>
+</div>
+
+    {{ include('point_vente/_form.html.twig') }}
+
+<div class="container">
+    <a href="{{ path('app_point_vente_index') }}"><h6>Back to list</h6></a>
+</div>
+{% endblock %}

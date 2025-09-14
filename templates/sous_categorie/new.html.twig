@@ -1,0 +1,16 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}New Sub Category{% endblock %}
+
+{% block body %}
+    <div class="container">
+        <h4>Create new sub category</h4>
+    </div>
+
+    {{ include('sous_categorie/_form.html.twig') }}
+
+    <div class="container">
+        <a href="{{ path('app_sous_categorie_index') }}"><h6>Back to list</h6></a>
+    </div>
+
+{% endblock %} 

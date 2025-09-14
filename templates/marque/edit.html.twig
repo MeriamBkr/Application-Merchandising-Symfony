@@ -1,0 +1,25 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Edit Brand{% endblock %}
+
+{% block body %}
+<div class="container" style="margin-top: 20px";>
+        <h4>Edit Brand</h4>
+    </div>
+    {%  for message in app.flashes('info') %}
+        <div class="alert alert-warning">
+            {{message}}
+        </div>
+    {% endfor %}
+    
+
+    {{ include('marque/_form.html.twig', {'button_label': 'Update'}) }}
+
+    <div class="container">
+    {{ include('marque/_delete_form.html.twig') }}
+
+    <a href="{{ path('app_marque_index') }}"><h6>Back to list</h6></a>
+    </div>
+
+    
+{% endblock %} 

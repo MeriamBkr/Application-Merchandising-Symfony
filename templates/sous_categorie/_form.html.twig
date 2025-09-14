@@ -1,0 +1,40 @@
+{% extends 'back/dash.html.twig' %}
+
+
+{% block title %}Sub Categories{% endblock %}
+
+
+{% block body %}
+
+
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+
+{{ form_start(form) }}
+    <div class="form-group">
+        {{ form_label(form.libelle,'Name') }}
+        {{ form_widget(form.libelle,{'attr':{'class':'form-control'}}) }}
+        {{ form_errors(form.libelle) }}
+    </div>
+    <div class="form-group" style="width:50px;">
+    {{ form_label(form.couleur,'Color') }}
+    {{ form_widget(form.couleur,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.couleur) }}
+    </div>
+    <div class="form-group">
+        {{ form_label(form.ProduitCategorie,'Category') }}
+        {{ form_widget(form.ProduitCategorie,{'attr':{'class':'form-control'}}) }}
+        {{ form_errors(form.ProduitCategorie) }}
+    </div>
+    <button class="btn btn-primary me-2">{{ button_label|default('Save') }}</button>
+{{ form_end(form) }}
+
+
+</div>
+    </div>
+</div>
+
+{% endblock %}
+ 

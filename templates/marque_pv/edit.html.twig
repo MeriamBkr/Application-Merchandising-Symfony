@@ -1,0 +1,27 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Edit Brand of point of sale{% endblock %}
+
+{% block body %}
+    <div class="container" style="margin-top: 20px";>
+        <h4>Edit Brand of point of sale</h4>
+    </div>
+
+    {%  for message in app.flashes('info') %}
+        <div class="alert alert-warning">
+            {{message}}
+        </div>
+    {% endfor %}
+
+    {{ include('marque_pv/_form.html.twig', {'button_label': 'Update'}) }}
+
+
+    <div class="container">
+    {{ include('marque_pv/_delete_form.html.twig') }}
+
+    <a href="{{ path('app_marque_p_v_index') }}"><h6>Back to list</h6></a>
+    </div>
+
+
+  
+{% endblock %} 

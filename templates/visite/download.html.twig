@@ -1,0 +1,54 @@
+{# {% extends "basePDF.html.twig" %}
+
+{% block title %}Report of the visit {{visite.nom}} {% endblock %}
+{% block body %}
+    <img src="http://the-webside.com/wp-content/uploads/2020/03/logo-1-1.png" width="10%" alt="main_logo">
+    <h4>Report of the visit "{{visite.Produit}}"</h4>
+    <table border = 1>
+        <tr>
+                <th>Visit's ID</th>  
+                <th>Visit's Name</th>
+                <th>Visit's Product</th>
+                <th>Visit's Availability</th> 
+                <th>Visit's Price</th>   
+                <th>Visit's Campaign</th>
+                <th>Visit's Date</th>
+                <th>Visit's Rank</th>
+        </tr>
+        <tbody>
+            <tr>
+                <td>{{ visite.id }}</td>
+                <td>{{ visite.nom }}</td>b
+                <td>{{ visite.Produit }}</td>
+                <td>{{ visite.availability }}</td>
+                <td>{{ visite.prix }}</td>
+                <td>{{ visite.Compagne }}</td>
+                <td>{{ visite.datePrisePhoto ? visite.datePrisePhoto|date('Y-m-d') : '' }}</td>
+                <td>{{ visite.ordre }}</td>
+            </tr>
+        </tbody>
+    </table>
+
+
+    
+{% endblock %} #}
+
+{% extends "basePDF.html.twig" %}
+
+{% block title %}Report of the visit {{visite.nom}} {% endblock %}
+{% block body %}
+    <img src="http://the-webside.com/wp-content/uploads/2020/03/logo-1-1.png" width="10%" alt="main_logo">
+    <h4>Report of the visit "{{visite.Produit}}"</h4>
+    <ul>
+                <li><b>ID:</b> {{ visite.id }}</li>
+                <li><b>Name:</b> {{ visite.nom }}</li>
+                <li><b>Product:</b> {{ visite.Produit }}</li>
+                <li><b>Availability:</b> {{ visite.availability }}</li>
+                <li><b>Price:</b> {{ visite.prix }}</li>
+                <li><b>Campaign:</b> {{ visite.Compagne }}</li>
+                <li><b>Date:</b> {{ visite.datePrisePhoto ? visite.datePrisePhoto|date('Y-m-d') : '' }}</li>
+                <li><b>Rank:</b> {{ visite.ordre }}</li>
+    </ul>
+{# <img src="{{asset('uploads/visits/'  ~ visite.photo )}} " width="40%"> #}
+{# <img src="{{ imageUrl }}" width="40%"> #}
+{% endblock %}

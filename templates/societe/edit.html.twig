@@ -1,0 +1,23 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Edit company{% endblock %}
+
+{% block body %}
+    <div class="container">
+        <h4>Edit Societe</h4>
+    </div>
+
+    {%  for message in app.flashes('info') %}
+        <div class="alert alert-warning">
+            {{message}}
+        </div>
+    {% endfor %}
+
+    {{ include('societe/_form.html.twig', {'button_label': 'Update'}) }}
+
+<div class="container">
+    {{ include('societe/_delete_form.html.twig') }}
+    <a href="{{ path('app_societe_index') }}"><h6>Back to list</h6></a>
+</div>
+   
+{% endblock %} 

@@ -1,0 +1,79 @@
+{% extends 'back/dash.html.twig' %}
+
+
+{% block title %}Products{% endblock %}
+
+
+{% block body %}
+
+
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+{{ form_start(form) }}
+
+
+<div class="form-group">
+    {{ form_label(form.firstname,'Firstname') }}
+    {{ form_widget(form.firstname,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.firstname) }}
+</div>
+<div class="form-group">
+    {{ form_label(form.lastname,'Lastname') }}
+    {{ form_widget(form.lastname,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.lastname) }}
+</div>
+<div class="form-group">
+    {{ form_label(form.email,'Email') }}
+    {{ form_widget(form.email,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.email) }}
+</div>
+<div class="form-group">
+    {{ form_label(form.sex,'Sex') }}
+    {{ form_widget(form.sex,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.sex) }}
+</div>
+<div class="form-group">
+    {{ form_label(form.password,'Password') }}
+    {{ form_widget(form.password,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.password) }}
+</div>
+<div class="form-group">
+    {{ form_label(form.address,'Address') }}
+    {{ form_widget(form.address,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.address) }}
+</div>
+<div class="form-group">
+    {{ form_label(form.zipcode,'Zipcode') }}
+    {{ form_widget(form.zipcode,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.zipcode) }}
+</div>
+<div class="form-group">
+    {{ form_label(form.city,'City') }}
+    {{ form_widget(form.city,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.city) }}
+</div>
+<div class="form-group">
+    {{ form_label(form.isVerified,'Is verififed') }}
+    {{ form_widget(form.isVerified) }}
+    {{ form_errors(form.isVerified) }}
+</div>
+<div class="form-group">
+    {{ form_label(form.roles,'Roles') }}
+    {{ form_widget(form.roles,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.roles) }}
+</div>
+<div class="form-group">
+    {{ form_label(form.Societe,'Company') }}
+    {{ form_widget(form.Societe,{'attr':{'class':'form-control'}}) }}
+    {{ form_errors(form.Societe) }}
+</div>
+    <button class="btn btn-primary me-2">{{ button_label|default('Save') }}</button>
+{{ form_end(form) }} 
+
+   </div>
+    </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,24 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Edit Campaign{% endblock %}
+
+{% block body %}
+    <div class="container" style="margin-top: 20px";>
+        <h4>Edit Campaign</h4>
+    </div>
+    {%  for message in app.flashes('info') %}
+        <div class="alert alert-warning">
+            {{message}}
+        </div>
+    {% endfor %}
+
+    {{ include('compagne/_form.html.twig', {'button_label': 'Update'}) }}
+
+    <div class="container">
+    {{ include('compagne/_delete_form.html.twig') }}
+
+    <a href="{{ path('app_compagne_index') }}"><h6>Back to list</h6></a>
+    </div>
+
+
+{% endblock %} 

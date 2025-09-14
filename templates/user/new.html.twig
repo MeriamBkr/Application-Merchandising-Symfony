@@ -1,0 +1,12 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}New User{% endblock %}
+{% block body %}
+<div class="container"  style="margin-top: 20px";>
+    <h4>Create new user</h4>
+</div>
+    {{ include('user/_form.html.twig') }}
+<div class="container">
+    <a href="{{ path('app_user_index') }}"><h6>Back to list</h6></a>
+</div>
+{% endblock %} 
